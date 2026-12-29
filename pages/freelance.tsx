@@ -273,7 +273,7 @@ export default function Freelance({ projects }: FreelanceProps) {
               <a className="btn btnSolid" href="mailto:pablo.villacanas@gmail.com">
                 Escribir un correo <span className="btnArrow">→</span>
               </a>
-              <a className="btn" href="https://www.linkedin.com/in/pablovillacanas" target="_blank" rel="noopener noreferrer">
+              <a className="btn" href="https://www.linkedin.com/in/pablo-villacanas" target="_blank" rel="noopener noreferrer">
                 LinkedIn
               </a>
               <a className="btn" href="https://github.com/pablovillacanas" target="_blank" rel="noopener noreferrer">
@@ -292,7 +292,7 @@ export default function Freelance({ projects }: FreelanceProps) {
           <span>© 2026 Pablo Villacañas</span>
           <div className="footerLinks">
             <a href="mailto:pablo.villacanas@gmail.com">Email</a>
-            <a href="https://www.linkedin.com/in/pablovillacanas" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/pablo-villacanas" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://github.com/pablovillacanas" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
         </div>

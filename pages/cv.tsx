@@ -14,7 +14,7 @@ export default function CV() {
 				</title>
 				<meta
 					name='description'
-					content='Currículum de Pablo Domínguez Villacañas: experiencia en DEUS, Situm, Opseeker y usheru, especializado en React/TypeScript, Next.js y arquitecturas cloud.'
+					content='Currículum de Pablo Domínguez Villacañas: experiencia en DEUS, Situm, Opseeker y usheru, especializado en React/TypeScript, Next.js, arquitecturas cloud y desarrollo con agentes de IA (Claude Certified Architect).'
 				/>
 				<meta name='robots' content='noindex, nofollow' />
 			</Head>
@@ -88,8 +88,8 @@ export default function CV() {
 								Node · Python · Django
 							</div>
 							<div>
-								<strong>AWS · Azure</strong>
-								Docker · Kubernetes · CI/CD
+								<strong>AWS · Azure · Google Cloud</strong>
+								Docker · Terraform · CI/CD
 							</div>
 						</ScrollReveal>
 					</div>
@@ -135,7 +135,7 @@ export default function CV() {
 									<div className={styles.statLabel}>Empresas / equipos</div>
 								</div>
 								<div className={styles.stat}>
-									<div className={styles.statValue}>3</div>
+									<div className={styles.statValue}>4</div>
 									<div className={styles.statLabel}>
 										Certificaciones técnicas
 									</div>
@@ -340,58 +340,69 @@ export default function CV() {
 
 						<div className={styles.skillsCols}>
 							<ScrollReveal variant='rise-lg'>
-								<h3>Frontend</h3>
+								<h3>IA &amp; agentes</h3>
+								<div className={styles.skillTags}>
+									<span className={styles.skillTag}>Claude API</span>
+									<span className={styles.skillTag}>Claude Code</span>
+									<span className={styles.skillTag}>MCP (Model Context Protocol)</span>
+									<span className={styles.skillTag}>Orquestación multiagente</span>
+									<span className={styles.skillTag}>LangGraph · LangChain</span>
+								</div>
+							</ScrollReveal>
+							<ScrollReveal variant='rise-lg' delay={60}>
+								<h3>Frontend &amp; móvil</h3>
 								<div className={styles.skillTags}>
 									<span className={styles.skillTag}>React</span>
 									<span className={styles.skillTag}>TypeScript</span>
 									<span className={styles.skillTag}>Next.js</span>
+									<span className={styles.skillTag}>React Native · Expo</span>
 									<span className={styles.skillTag}>Tailwind CSS</span>
 									<span className={styles.skillTag}>deck.gl</span>
 								</div>
 							</ScrollReveal>
-							<ScrollReveal variant='rise-lg' delay={60}>
+							<ScrollReveal variant='rise-lg' delay={120}>
 								<h3>Backend &amp; datos</h3>
 								<div className={styles.skillTags}>
-									<span className={styles.skillTag}>Node.js</span>
+									<span className={styles.skillTag}>Node.js · Fastify</span>
 									<span className={styles.skillTag}>Python</span>
 									<span className={styles.skillTag}>Django</span>
-									<span className={styles.skillTag}>Ruby on Rails</span>
 									<span className={styles.skillTag}>Spring Boot</span>
-									<span className={styles.skillTag}>
-										Gestión de bases de datos
-									</span>
+									<span className={styles.skillTag}>Ruby on Rails</span>
+									<span className={styles.skillTag}>PostgreSQL</span>
+									<span className={styles.skillTag}>SQLite · Drizzle ORM</span>
 								</div>
 							</ScrollReveal>
-							<ScrollReveal variant='rise-lg' delay={120}>
+							<ScrollReveal variant='rise-lg' delay={180}>
 								<h3>Cloud &amp; DevOps</h3>
 								<div className={styles.skillTags}>
 									<span className={styles.skillTag}>AWS</span>
 									<span className={styles.skillTag}>Azure</span>
+									<span className={styles.skillTag}>Google Cloud</span>
+									<span className={styles.skillTag}>Terraform</span>
 									<span className={styles.skillTag}>Docker</span>
 									<span className={styles.skillTag}>Kubernetes</span>
-									<span className={styles.skillTag}>
-										CI/CD · GitHub Actions
-									</span>
+									<span className={styles.skillTag}>CI/CD · GitHub Actions</span>
 									<span className={styles.skillTag}>Git</span>
 								</div>
 							</ScrollReveal>
-							<ScrollReveal variant='rise-lg' delay={180}>
-								<h3>Metodología</h3>
+							<ScrollReveal variant='rise-lg' delay={240}>
+								<h3>Metodología &amp; testing</h3>
 								<div className={styles.skillTags}>
 									<span className={styles.skillTag}>Agile / Scrum</span>
+									<span className={styles.skillTag}>Jest · Playwright</span>
 									<span className={styles.skillTag}>Jira</span>
 									<span className={styles.skillTag}>Microsoft ADO</span>
 									<span className={styles.skillTag}>Gestión de proyectos</span>
 								</div>
 							</ScrollReveal>
-							<ScrollReveal variant='rise-lg' delay={240}>
+							<ScrollReveal variant='rise-lg' delay={300}>
 								<h3>Idiomas</h3>
 								<div className={styles.skillTags}>
 									<span className={styles.skillTag}>Español — nativo</span>
 									<span className={styles.skillTag}>Inglés — profesional</span>
 								</div>
 							</ScrollReveal>
-							<ScrollReveal variant='rise-lg' delay={300}>
+							<ScrollReveal variant='rise-lg' delay={360}>
 								<h3>Soft skills</h3>
 								<div className={styles.skillTags}>
 									<span className={styles.skillTag}>Liderazgo de equipo</span>
@@ -413,6 +424,21 @@ export default function CV() {
 						</h2>
 
 						<div className={styles.cards} style={{ marginBottom: '2.5rem' }}>
+							<ScrollReveal
+								variant='rise-lg'
+								as='div'
+								className={styles.card}
+								style={{ gridColumn: '1 / -1' }}
+							>
+								<div className={styles.cardMeta}>
+									Certificación · Anthropic · 2026
+								</div>
+								<h3>Claude Certified Architect — Foundations</h3>
+								<p>
+									Diseño de soluciones con Claude: agentes, uso de herramientas,
+									MCP y Claude Code.
+								</p>
+							</ScrollReveal>
 							<ScrollReveal variant='rise-lg' as='div' className={styles.card}>
 								<div className={styles.cardMeta}>Certificación · Oracle</div>
 								<h3>Oracle Certified Professional, Java SE 8</h3>
@@ -512,7 +538,7 @@ export default function CV() {
 							</a>
 							<a
 								className='btn'
-								href='https://www.linkedin.com/in/pablovillacanas'
+								href='https://www.linkedin.com/in/pablo-villacanas'
 								target='_blank'
 								rel='noopener noreferrer'
 							>
@@ -546,7 +572,7 @@ export default function CV() {
 					<div className='footerLinks'>
 						<a href='mailto:pablo.villacanas@gmail.com'>Email</a>
 						<a
-							href='https://www.linkedin.com/in/pablovillacanas'
+							href='https://www.linkedin.com/in/pablo-villacanas'
 							target='_blank'
 							rel='noopener noreferrer'
 						>

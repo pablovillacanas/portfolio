@@ -41,7 +41,7 @@ export default function Home() {
 						</a>
 						<a
 							className='btn'
-							href='https://www.linkedin.com/in/pablovillacanas'
+							href='https://www.linkedin.com/in/pablo-villacanas'
 							target='_blank'
 							rel='noopener noreferrer'
 						>

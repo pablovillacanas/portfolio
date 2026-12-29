@@ -256,7 +256,7 @@ export default function AgenteIAVerificacion() {
           <span>© 2026 Pablo Villacañas</span>
           <div className="footerLinks">
             <a href="mailto:pablo.villacanas@gmail.com">Email</a>
-            <a href="https://www.linkedin.com/in/pablovillacanas" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/pablo-villacanas" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
         </div>
       </footer>

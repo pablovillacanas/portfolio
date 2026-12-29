@@ -64,7 +64,7 @@ export default function PrintCV({ projects, lastUpdated }: Props) {
 									</li>
 									<li>
 										<em className={styles.contactIcon}>in</em>
-										linkedin.com/in/pablovillacanas
+										linkedin.com/in/pablo-villacanas
 									</li>
 									<li>
 										<em className={styles.contactIcon}>gh</em>
@@ -85,24 +85,33 @@ export default function PrintCV({ projects, lastUpdated }: Props) {
 							<div className={styles.sidebarSection}>
 								<h2 className={styles.sidebarSectionTitle}>Tecnologías</h2>
 
-								<p className={styles.skillGroup}>Frontend</p>
+								<p className={styles.skillGroup}>IA &amp; agentes</p>
 								<p className={styles.skillList}>
-									React · TypeScript · Next.js · Tailwind CSS · deck.gl
+									Claude API · Claude Code · MCP · Orquestación multiagente ·
+									LangGraph
+								</p>
+
+								<p className={styles.skillGroup}>Frontend &amp; móvil</p>
+								<p className={styles.skillList}>
+									React · TypeScript · Next.js · React Native · Expo · Tailwind
+									CSS · deck.gl
 								</p>
 
 								<p className={styles.skillGroup}>Backend &amp; datos</p>
 								<p className={styles.skillList}>
-									Node.js · Python · Django · Ruby on Rails · Spring Boot
+									Node.js · Fastify · Python · Django · Spring Boot · Ruby on
+									Rails · PostgreSQL · SQLite
 								</p>
 
 								<p className={styles.skillGroup}>Cloud &amp; DevOps</p>
 								<p className={styles.skillList}>
-									AWS · Azure · Docker · Kubernetes · CI/CD · GitHub Actions
+									AWS · Azure · Google Cloud · Terraform · Docker · Kubernetes ·
+									CI/CD · GitHub Actions
 								</p>
 
-								<p className={styles.skillGroup}>Metodología</p>
+								<p className={styles.skillGroup}>Metodología &amp; testing</p>
 								<p className={styles.skillList}>
-									Agile · Scrum · Jira · Microsoft ADO
+									Agile · Scrum · Jira · Microsoft ADO · Jest · Playwright
 								</p>
 							</div>
 
@@ -133,8 +142,10 @@ export default function PrintCV({ projects, lastUpdated }: Props) {
 								experiencia liderando equipos de desarrollo y construyendo
 								producto end-to-end para compañías internacionales.
 								Especializado en React, TypeScript y Next.js, con sólida
-								experiencia en arquitecturas cloud (AWS, Azure) y desarrollo
-								backend con Python/Django y Spring Boot. Formación en psicología
+								experiencia en arquitecturas cloud (AWS, Azure, Google Cloud) y
+								desarrollo backend con Python/Django y Spring Boot. Claude
+								Certified Architect (Anthropic), con experiencia construyendo
+								agentes de IA y servidores MCP. Formación en psicología
 								que enriquece el enfoque en experiencia de usuario, comunicación
 								y liderazgo. Idiomas de trabajo: español nativo, inglés
 								profesional.
@@ -287,6 +298,12 @@ export default function PrintCV({ projects, lastUpdated }: Props) {
 							</div>
 
 							<div className={styles.certsGrid}>
+								<div className={styles.certItem}>
+									<span className={styles.certIssuer}>Anthropic</span>
+									<span className={styles.certName}>
+										Claude Certified Architect — Foundations (2026)
+									</span>
+								</div>
 								<div className={styles.certItem}>
 									<span className={styles.certIssuer}>Oracle</span>
 									<span className={styles.certName}>
